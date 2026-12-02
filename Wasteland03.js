@@ -1,5 +1,5 @@
 // @title WasteLand03
-// @by EVZ
+// @by DY
 // script by @Dyenn
 // @licese CC BY-NC-SA 4.0
 
